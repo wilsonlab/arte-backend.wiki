@@ -16,7 +16,8 @@ Delete kernel using
 
      rpm -e kernel-name.EL
 
-Troubleshooting:
+_**Troubleshooting:**_
+
 If programs still think you are operating with 8gb of memory, do the following:
 
 Use VIM or emacs to edit the kernel boot parameter. To do this, directly edit a GRUB config file located at /boot/grub/grub.conf. Add the following at the end of the line starting with "kernel /vmlinuz-".
