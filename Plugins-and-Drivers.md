@@ -1,1 +1,9 @@
-pd
+After installing the correct linux distro, install the NIDAQ driver (located in the downloads folder) and boost version 1.45 (also located in downloads). You will also need to install gtkmm-2.4 which is not available in the official CentOS repositories but is available on RPMforge. To install RPMforge see here: http://wiki.centos.org/AdditionalResources/Repositories/RPMForge
+
+Then you can install gtkmm-2.4 using
+
+     yum list *gtkmm24*
+
+
+
+Following these installations, run the mwl_scope nidaqmx test program, which should build and run fine on test machine.
