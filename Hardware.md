@@ -26,4 +26,6 @@ Optical Drive: 24x DVD+/-R/+/-RW DUAL LAYER DRIVE
 
 Graphics: AMD Radeon R7 250X 1GB
 
-PCI slots: 5x PCI-e 16x ( 4 available ), 1x PCI-e 1x (available )
+PCI slots: 5x PCI-e 16x, 1x PCI-e 1x
+
+**internal ethernet card was swapped out with Intel PRO/1000 PT Desktop Adapter
