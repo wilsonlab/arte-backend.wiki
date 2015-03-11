@@ -3,6 +3,7 @@ Linux version is CentOS 5.11, 32 bit, non PAE.
 CentOS 5.11 can be downloaded from http://vault.centos.org/. Only the PAE version is available, so after downloading, the nonPAE kernel must be downloaded and set to be the default upon booting. A non-PAE kernel can be acquired with:
 
      yum install kernel
+     yum install kernel-devel
 
 (Conversely, "yum install kernel-PAE" installs the PAE version).
 
