@@ -1,1 +1,24 @@
-Linux
+Linux version is CentOS 5.11, 32 bit, non PAE.
+
+CentOS 5.11 can be downloaded from http://vault.centos.org/. Only the PAE version is available, so after downloading, the nonPAE kernel must be downloaded and set to be the default upon booting. A non-PAE kernel can be acquired with:
+
+     yum install kernel
+
+(Conversely, "yum install kernel-PAE" installs the PAE version).
+
+The PAE kernel can then be deleted:
+
+Determine kernels using
+
+     rpm -qa | grep kernel
+
+Delete kernel using
+
+     rpm -e kernel-name.EL
+
+Troubleshooting:
+If programs still think you are operating with 8gb of memory, do the following:
+
+Use VIM or emacs to edit the kernel boot parameter. To do this, directly edit a GRUB config file located at /boot/grub/grub.conf. Add the following at the end of the line starting with "kernel /vmlinuz-".
+
+     mem=4096M
