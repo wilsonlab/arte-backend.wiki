@@ -4,7 +4,8 @@ The base system is a reasonably modern desktop computer with multiple PCI slots,
 Nvidia drivers (in rpmforge repo) will be needed for the graphics card, and the NI card(s) is/are driven with the NIDaqmx driver.
 
 
-_Currently using:_
+
+**_Currently using:_**
 
 http://www.newegg.com/Product/Product.aspx?Item=N82E16883229494
 
