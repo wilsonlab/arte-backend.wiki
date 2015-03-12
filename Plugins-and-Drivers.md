@@ -11,3 +11,5 @@ Following these installations, run the mwl_scope nidaqmx test program (in the do
 Then install the GCC4.4:
 
      yum install gcc44 ::note that there is no dot
+
+If your computer is like "what gcc?" when you ask "which gcc," then rename your /usr/bin/gcc44 folder as /gcc, and the g++44 folder as /g++. (You may also have to uninstall any other old versions of gcc that are floating around on your computer).
