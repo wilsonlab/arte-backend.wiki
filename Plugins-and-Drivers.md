@@ -10,4 +10,4 @@ Following these installations, run the mwl_scope nidaqmx test program (in the do
 
 Then install the GCC4.4:
 
-     yum install gcc44 #note that there is no dot
+     yum install gcc44 ::note that there is no dot
