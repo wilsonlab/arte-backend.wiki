@@ -8,7 +8,7 @@ Then you can install gtkmm-2.4 using
 
 Following these installations, run the mwl_scope nidaqmx test program (in the downloads file), which should build and run fine on test machine.
 
-Then install the GCC4.4:
+5. Then install the GCC4.4:
 
      yum install gcc44 ::note that there is no dot
 
