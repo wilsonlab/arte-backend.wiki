@@ -18,8 +18,6 @@ To get started, procure a compatible computer (see hardware). The next steps are
 
 6. Running the NIDAQ test
 
-**Setting up ARTE:**
-
-7. get the newest GCC-
+7. get the newest GCC
 
 TBC...
