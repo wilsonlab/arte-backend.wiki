@@ -18,6 +18,6 @@ To get started, procure a compatible computer (see hardware). The next steps are
 
 6. Running the NIDAQ test
 
-7. get the newest GCC
+7. install gcc4.4
 
 TBC...
