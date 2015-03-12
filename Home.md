@@ -20,4 +20,6 @@ To get started, procure a compatible computer (see hardware). The next steps are
 
 7. install gcc4.4
 
+8. install google protobuf
+
 TBC...
