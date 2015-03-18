@@ -14,4 +14,3 @@
 
 If your computer is like "what gcc?" when you ask "which gcc," then rename your /usr/bin/gcc44 folder as /gcc, and the g++44 folder as /g++. (You may also have to uninstall any other old versions of gcc that are floating around on your computer).
 
-**6.** Install google protobuf from https://github.com/google/protobuf
