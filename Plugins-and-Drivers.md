@@ -1,4 +1,6 @@
-**Steps 1&2.** After installing the correct linux distro, install the NIDAQ driver (located in the downloads folder) and boost version 1.45 (also located in downloads). You will also need to install gtkmm-2.4 which is not available in the official CentOS repositories but is available on RPMforge. To install RPMforge see here: http://wiki.centos.org/AdditionalResources/Repositories/RPMForge
+**Step 1.** After installing the correct linux distro, install the NIDAQ driver (located in the downloads folder) and boost version 1.45 (also located in downloads). More information on NIDAQ configuration is in the download, under NI-DAQmx 8.0.1 for Linux Configuration Guide.
+
+**Step 2.**You will also need to install gtkmm-2.4 which is not available in the official CentOS repositories but is available on RPMforge. To install RPMforge see here: http://wiki.centos.org/AdditionalResources/Repositories/RPMForge
 
 **3.** Then you can install gtkmm-2.4 using
 
