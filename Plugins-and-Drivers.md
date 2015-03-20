@@ -24,6 +24,12 @@ And the rest (bus number and dev number) using
 
      /sbin/lspci -v
 
+You may need to change your device name to Dev1. Look at 
+
+     /sbin/lspci -m
+
+For your output, each device is described on a single line. "Some  of the arguments are positional: slot, class, vendor name, device name, subsystem vendor name and subsystem name (the last two are  empty if  the  device  has no subsystem); the remaining arguments are optional." (From http://manpages.ubuntu.com/manpages/hardy/man8/lspci.8.html). You want your device name listed here to match the line of code in your config file that looks like [DAQmxDevice NAME].
+
 _// getting error -201042 that "device specifications does not match hardware in system. change the device specification to match a device present in your system or change device specification to be less specific. Property: Name. Line number 5." FYI current name is set as DAQmxDevice Dev1_
 
 After editing, do the following to import the edited file:
