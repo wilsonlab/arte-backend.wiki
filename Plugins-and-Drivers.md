@@ -22,7 +22,7 @@ If your computer is like "what gcc?" when you ask "which gcc," then rename your 
 
 And the rest (bus number and dev number) using
 
-     /sbin/lspci
+     /sbin/lspci -v
 
 After editing, do the following to import the edited file:
      
