@@ -23,3 +23,5 @@ If your computer is like "what gcc?" when you ask "which gcc," then rename your 
 To import the edited file:
      
      nidaqmxconfig --import <file name>
+
+// how do you determine PCI.BusNumb and PCI.DevNum??
