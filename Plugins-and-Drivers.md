@@ -20,8 +20,10 @@ If your computer is like "what gcc?" when you ask "which gcc," then rename your 
 
      nilsdev --verbose
 
-To import the edited file:
+And the rest (bus number and dev number) using
+
+     /sbin/lspci
+
+After editing, do the following to import the edited file:
      
      nidaqmxconfig --import <file name>
-
-// how do you determine PCI.BusNum and PCI.DevNum??
