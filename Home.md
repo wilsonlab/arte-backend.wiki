@@ -20,6 +20,8 @@ To get started, procure a compatible computer (see hardware). The next steps are
 
 7. Install gcc4.4
 
+8. Configure NIDAQ
+
 **Installing ARTE**
 
 8. Get it from github
