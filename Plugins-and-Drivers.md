@@ -24,4 +24,4 @@ To import the edited file:
      
      nidaqmxconfig --import <file name>
 
-// how do you determine PCI.BusNumb and PCI.DevNum??
+// how do you determine PCI.BusNum and PCI.DevNum??
