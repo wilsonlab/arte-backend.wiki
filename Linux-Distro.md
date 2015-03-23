@@ -19,7 +19,7 @@ Delete kernel using
 
 See troubleshooting below if problems persist.
 
-_Troubleshooting:_
+--> _Troubleshooting:_
 
 If programs still think you are operating with 8gb of memory, do the following:
 
