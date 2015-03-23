@@ -27,6 +27,7 @@ Use VIM or emacs to edit the kernel boot parameter. To do this, directly edit a 
 
      mem=4096M
 
+
 **Step 2.** Turn off SELINUX
 
 You can easily do this on the GUI: On the System menu, point to Administration and then click Security Level and Firewall to display the Security Level Configuration dialog box. Click the SELinux tab. In the SELinux Setting select Disabled and restart the computer.
