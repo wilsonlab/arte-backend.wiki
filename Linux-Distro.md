@@ -24,6 +24,9 @@ See troubleshooting below if problems persist.
 
 You can easily do this on the GUI: On the System menu, point to Administration and then click Security Level and Firewall to display the Security Level Configuration dialog box. Click the SELinux tab. In the SELinux Setting select Disabled and restart the computer.
 
+
+
+
 _**Troubleshooting:**_
 
 If programs still think you are operating with 8gb of memory, do the following:
