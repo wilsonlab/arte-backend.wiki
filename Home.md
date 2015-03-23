@@ -8,6 +8,8 @@ To get started, procure a compatible computer (see hardware). The next steps are
 
 2. Change the kernel from PAE to non-PAE
 
+3. Turn off SELINUX
+
 **Plugins & Drivers:**
 
 3. Install the NIDAQ driver
