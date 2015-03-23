@@ -1,4 +1,4 @@
-Linux version is CentOS 5.11, 32 bit, non PAE.
+**Step 1** Linux version is CentOS 5.11, 32 bit, non PAE.
 
 CentOS 5.11 can be downloaded from http://vault.centos.org/. Only the PAE version is available, so after downloading, the nonPAE kernel must be downloaded and set to be the default upon booting. A non-PAE kernel can be acquired with:
 
@@ -16,6 +16,13 @@ Determine kernels using
 Delete kernel using
 
      rpm -e kernel-name.EL
+
+See troubleshooting below if problems persist.
+
+
+**Step 2.** Turn off SELINUX
+
+You can easily do this on the GUI: On the System menu, point to Administration and then click Security Level and Firewall to display the Security Level Configuration dialog box. Click the SELinux tab. In the SELinux Setting select Disabled and restart the computer.
 
 _**Troubleshooting:**_
 
