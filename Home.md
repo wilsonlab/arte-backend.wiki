@@ -1,6 +1,6 @@
 Welcome to the arte-backend wiki!
 
-To get started, procure a compatible computer (see hardware). The next steps are:
+To get started, procure a compatible computer (see hardware) and NIDAQ cards (also see hardware). The next steps are:
 
 **Linux Distro:**
 
