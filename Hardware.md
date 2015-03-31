@@ -1,4 +1,4 @@
-The base system is a reasonably modern desktop computer with multiple PCI slots, a NIDaq acquisition card (NI-6254), and an nVidia graphics card.
+The base system is a reasonably modern desktop computer with multiple PCI slots, a NIDaq acquisition card (NI-6254), and an nVidia graphics card. You will need 4 NI-DAQ cards for a 32 tetrode drive, and a PCI slot per card. The cards should be connected with ribbon cable.
 
 
 Nvidia drivers (in rpmforge repo) will be needed for the graphics card, and the NI card(s) is/are driven with the NIDaqmx driver.
