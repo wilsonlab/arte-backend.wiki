@@ -30,4 +30,9 @@ To get started, procure a compatible computer (see hardware) and NIDAQ cards (al
 9. Configure NIDAQ
 
 
+**Spike Visualizer**
+
+10. Run and test spike visualizer
+
+
 TBC...
