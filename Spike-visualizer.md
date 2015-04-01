@@ -1,6 +1,6 @@
-**1.** Install openGL using 
+**1.** Install freeGLUT and glew using 
 
-     yum install freeglut-devel
+     sudo yum install freeglut-devel glew-devel 
 
 **2.** The build file for the spike visualizer is 
 
