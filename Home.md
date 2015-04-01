@@ -32,7 +32,7 @@ To get started, procure a compatible computer (see hardware) and NIDAQ cards (al
 
 **Spike Visualizer**
 
-10. Install freeGL
+10. Install freeGLUT and GLEW
 
 11. Run and test spike visualizer
 
