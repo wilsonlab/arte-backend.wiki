@@ -1,4 +1,8 @@
-The build file for the spike visualizer is 
+**1.** Install openGL using 
+
+     yum install freeglut-devel
+
+**2.** The build file for the spike visualizer is 
 
      arte-backend/scripts/spkLinuxBuild.sh
 
