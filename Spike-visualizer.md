@@ -4,12 +4,6 @@
 
 **2.** The build file for the spike visualizer is: 
 
-     arte-backend/scripts/spkLinuxBuild.sh
+     arte-backend/scripts/visualizer/SpikeViewer/buildLinux.sh
 
-the build file creates an executable:
-
-     arte-backend/scripts/arteSpikeViewer
-
-and the files for the visualizer are in:
-
-     arte-backend/src/visualizers/BasicSpikeViewer/
+the build file creates an executable called SpikeViewer in the same folder
