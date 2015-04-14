@@ -16,3 +16,5 @@
 
 If your computer is like "what gcc?" when you ask "which gcc," then rename your /usr/bin/gcc44 folder as /gcc, and the g++44 folder as /g++. (You may also have to uninstall any other old versions of gcc that are floating around on your computer).
 
+
+// NOTE: the nidaq driver will only install with gcc4.1.2 so make sure you install the driver before you update GCC. If you don't and need old GCCs, this is a good link: http://www.rpmfind.net/linux/rpm2html/search.php?query=gcc-c%2B%2B
