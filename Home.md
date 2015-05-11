@@ -30,11 +30,13 @@ To get started, procure a compatible computer (see hardware) and NIDAQ cards (al
 9. Configure NIDAQ
 
 
-**Spike Visualizer**
+**Spike/LFP Visualizer**
 
 10. Install freeGLUT and GLEW
 
 11. Run and test spike visualizer
+
+12. Run LFP visualizer
 
 
 TBC...
