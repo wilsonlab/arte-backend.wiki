@@ -12,3 +12,7 @@ You need openGL version 2+ in order to run the spike viewer. As far as I can tel
      arte-backend/scripts/visualizer/SpikeViewer/buildLinux.sh
 
 the build file creates an executable called SpikeViewer in the same folder
+
+to test the spike viewer, run the SpikeViewer and arte-mock-data executable. make sure your SpikeViewer is set to get data from port 5228. (the data file is not uploaded on github, so find one somewhere)
+         
+    path/to/arte-mock-data --format ArteOld --file path/to/data.tt --ip 127.0.0.1 --localport 5227 --destport 5228 --startTime 4492
