@@ -15,4 +15,4 @@ the build file creates an executable called SpikeViewer in the same folder
 
 to test the spike viewer, run the SpikeViewer and arte-mock-data executable. make sure your SpikeViewer is set to get data from port 5228. (the data file is not uploaded on github, so find one somewhere)
          
-    path/to/arte-mock-data --format ArteOld --file path/to/data.tt --ip 127.0.0.1 --localport 5227 --destport 5228 --startTime 4492
+    arte-backend/scripts/visualizer/SpikeViewer/arte-mock-data --format ArteOld --file path/to/data.tt --ip 127.0.0.1 --localport 5227 --destport 5228 --startTime 4492
