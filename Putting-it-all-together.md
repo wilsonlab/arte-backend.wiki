@@ -14,7 +14,8 @@ to run 8 at once:
 
      seq 8 | parallel -n0 filename
 
+-- need to name each window differently so it can be moved separetely
 
 can move windows with script in move.sh
 
--- need to combine scripts, have multiple windows open, and ability to insert ports
+-- need to combine scripts, and ability to insert ports
