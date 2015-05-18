@@ -4,9 +4,9 @@ install GNU parallel:
 
      sudo apt-get install parallel
 
-install devilspie with
+install wmctrl with
 
-     sudo apt-get install devilspie
+     sudo apt-get install wmctrl
 
 to run 8 at once:
 
