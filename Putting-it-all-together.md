@@ -6,7 +6,11 @@ install GNU parallel:
 
 install xdotool with
 
-     apt-get install xdotool 
+    sudo apt-get install xdotool 
+
+and wmctrl with
+
+    sudo apt-get install wmctrl
 
 to run 8 at once:
 
