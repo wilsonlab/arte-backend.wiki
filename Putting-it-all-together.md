@@ -14,6 +14,7 @@ to run 8 at once:
 
      seq 8 | parallel -n0 filename
 
-//how do I get them to open in different places? how about insert ports?
 
-can move windows with script in move.sh but isnt working for spike viewer windows
+can move windows with script in move.sh
+
+-- need to combine scripts, have multiple windows open, and ability to insert ports
