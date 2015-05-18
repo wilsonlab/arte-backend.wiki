@@ -4,6 +4,10 @@ install GNU parallel:
 
      sudo apt-get install parallel
 
+install xdotool with
+
+     apt-get install xdotool 
+
 to run 8 at once:
 
      seq 8 | parallel -n0 filename
