@@ -4,13 +4,9 @@ install GNU parallel:
 
      sudo apt-get install parallel
 
-install xdotool with
+install devilspie with
 
-    sudo apt-get install xdotool 
-
-and wmctrl with
-
-    sudo apt-get install wmctrl
+     sudo apt-get install devilspie
 
 to run 8 at once:
 
