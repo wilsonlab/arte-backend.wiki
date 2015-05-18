@@ -3,3 +3,9 @@
 install GNU parallel:
 
      sudo apt-get install parallel
+
+to run 8 at once:
+
+     seq 8 | parallel -n0 filename
+
+//how do I get them to open in different places? how about insert ports?
