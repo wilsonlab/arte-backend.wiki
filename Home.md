@@ -38,5 +38,8 @@ To get started, procure a compatible computer (see hardware) and NIDAQ cards (al
 
 12. Run LFP visualizer
 
+**Putting it all together**
+
+13. Getting multiple visualizers to run at once
 
 TBC...
