@@ -1,10 +1,9 @@
 **1.** Install freeGLUT and glew using 
+     sudo apt-get install libXmu-dev libXi-dev dos2unix git wget
+     sudo apt-get install libgl1-mesa-dev
+     
 
-     sudo yum install freeglut-devel glew-devel 
-
-(or equivalent if switching to ubuntu, etc)
-
-You need openGL version 2+ in order to run the spike viewer. As far as I can tell this isn't compatible with Centos 5 so you will likely need to compile and run on a different machine than you are running ARTE.
+You need openGL version 2+ in order to run the spike viewer. As far as I can tell this isn't compatible with Centos 5 so you will likely need to compile and run on a different machine than you are running ARTE. The code above is for ubuntu
 
 
 **2.** The build file for the spike visualizer is: 
