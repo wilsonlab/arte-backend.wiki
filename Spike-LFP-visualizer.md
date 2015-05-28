@@ -1,4 +1,5 @@
 **1.** Install freeGLUT and glew using 
+
      sudo apt-get install libXmu-dev libXi-dev dos2unix git wget
      sudo apt-get install libgl1-mesa-dev
      
