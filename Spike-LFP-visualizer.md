@@ -4,6 +4,8 @@
      sudo apt-get install libgl1-mesa-dev
      sudo apt-get install freeglut3 freeglut3-dev
      sudo apt-get install binutils-gold
+     sudo apt-get install libglew-dev
+
      
 
 You need openGL version 2+ in order to run the spike viewer. As far as I can tell this isn't compatible with Centos 5 so you will likely need to compile and run on a different machine than you are running ARTE. The code above is for ubuntu
