@@ -17,7 +17,7 @@ And the rest (bus number) using
      /sbin/lspci -v
 
 
-I honestly could not figure out how to get the device number so I just guessed and checked to see if the file would import or not. When the device number is wrong it also throws an error for device name when trying to import, even if it's correct.
+I honestly could not figure out how to get the device number so I just guessed and checked to see if the file would import or not. When the device number is wrong it also throws an error for device name when trying to import, even if it's correct. It also seems to work without the device number so in the end I just took it out.
 
 After editing, do the following to import the edited file:
      
