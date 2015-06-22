@@ -21,4 +21,4 @@ I honestly could not figure out how to get the device number so I just guessed a
 
 After editing, do the following to import the edited file:
      
-     nidaqmxconfig --import <file name>
+     nidaqmxconfig --import <file name> --eraseconfig
