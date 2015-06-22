@@ -22,3 +22,5 @@ I honestly could not figure out how to get the device number so I just guessed a
 After editing, do the following to import the edited file:
      
      nidaqmxconfig --import <file name> --eraseconfig
+
+There is also a good tutorial here if troubles are being had: http://golem.fjfi.cvut.cz/wiki/SW/LabVIEW/LinuxIssues/Inst6133LinuxReport.pdf
