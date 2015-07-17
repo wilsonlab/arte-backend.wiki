@@ -42,4 +42,6 @@ To get started, procure a compatible computer (see hardware) and NIDAQ cards (al
 
 13. Getting multiple visualizers to run at once
 
+14. Optimize operating system
+
 TBC...
